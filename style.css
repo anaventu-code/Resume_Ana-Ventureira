@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    font-size: 14px;
+    background: linear-gradient(135deg, #ffe6f0, #fff);
+    color: #222;
+}
+
+/* MAIN CARD */
+main {
+    display: grid;
+    grid-template-columns: 38% 62%;
+    margin-top: 25px;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+#mainLeft {
+    background: linear-gradient(180deg, #ff4d8d, #ff85b3);
+    color: white;
+    padding: 25px;
+}
+
+/* RIGHT SIDE */
+#mainRight {
+    padding: 25px;
+    background: #fff8fb;
+}
+
+/* NAME */
+h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+/* TITLE */
+h2 {
+    font-size: 15px;
+    font-weight: normal;
+    color: #ffe6f0;
+    margin-top: 0;
+}
+
+/* HEADINGS (VISIBLE BOTH SIDES) */
+h3 {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #ff4d8d;
+    border-left: 4px solid #ff85b3;
+    padding-left: 8px;
+}
+
+/* RIGHT SIDE BOXES */
+#mainRight section {
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+}
+
+/* TEXT */
+p, li {
+    line-height: 1.6;
+}
+
+/* ICONS */
+i {
+    margin-right: 6px;
+    color: #fff;
+}
+
+/* LIST */
+ul {
+    padding-left: 18px;
+}
+
+/* LINKS */
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* FORCE LEFT SIDE TEXT VISIBILITY */
+#mainLeft h3,
+#mainLeft p,
+#mainLeft a {
+    color: white;
+}
